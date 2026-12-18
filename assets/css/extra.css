@@ -1,0 +1,24 @@
+/* Páginas de contenido (sueldos, guías y app). Usa las variables de site.css. */
+.answer {
+  background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r-md);
+  padding: 22px 24px; margin: 8px 0 28px; font-family: var(--receipt);
+}
+.answer .label { color: var(--ink-soft); font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; }
+.answer .big { font: 700 clamp(2.2rem, 7vw, 3.2rem)/1.05 var(--display); color: var(--green); margin: 6px 0 4px; font-family: var(--display); }
+.answer .sub { color: var(--ink-soft); font-family: var(--body); }
+.answer .row { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px dashed var(--line); font-variant-numeric: tabular-nums; }
+.answer .row:first-of-type { margin-top: 14px; }
+.answer .row.total { font-weight: 700; }
+.note { background: var(--paper-2); border-radius: var(--r-sm); padding: 14px 16px; margin: 18px 0; color: var(--ink-soft); font-size: .95rem; }
+.links { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; padding: 0; list-style: none; margin: 14px 0; }
+.links li { margin: 0 !important; }
+.links a { display: block; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--sheet); text-decoration: none; color: var(--ink); font-weight: 600; }
+.links a small { display: block; font-weight: 400; color: var(--ink-soft); }
+.prose ol { padding-left: 1.3em; }
+.prose ol li { margin: 8px 0; }
+.prose .table-wrap { overflow-x: auto; }
+.prose td.num, .prose th.num { text-align: right; white-space: nowrap; }
+@media (max-width: 560px) {
+  .prose table { font-size: .9rem; }
+  .prose th, .prose td { padding: 9px 5px; }
+}
